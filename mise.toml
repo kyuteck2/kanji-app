@@ -1,0 +1,14 @@
+[tools]
+python = "3.12"
+
+[tasks.setup]
+description = "初回セットアップ"
+run = [
+    "python -m venv .venv",
+    ".venv\\Scripts\\python.exe -m pip install --upgrade pip",
+    ".venv\\Scripts\\python.exe -m pip install kivy gTTS pygame"
+]
+
+[tasks.run]
+description = "漢字アプリ起動"
+run = '.venv\\Scripts\\python.exe main.py'
